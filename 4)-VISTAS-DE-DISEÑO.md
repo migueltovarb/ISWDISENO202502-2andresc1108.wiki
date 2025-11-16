@@ -5,3 +5,4 @@
 # 4.2 Diagrama de Clases
 <img width="840" height="691" alt="image" src="https://github.com/user-attachments/assets/158bcb58-56b6-4320-b33c-f1d4373bc367" />
 
+# 4.3 Diagrama de Componentes
