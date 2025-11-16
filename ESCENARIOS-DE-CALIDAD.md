@@ -4,7 +4,7 @@
 
 **Descripción:**
 
-El sistema debe ser capaz de proteger la información sensible (credenciales, datos de acceso) y reaccionar de forma inmediata ante cualquier intento de acceso no autorizado o malintencionado.
+El sistema debe ser capaz de proteger la información sensible y reaccionar de forma inmediata ante cualquier intento de acceso no autorizado o malintencionado.
 
  * **Escenario:** Intento de acceso con credencial reportada como robada o no registrada.
  * **Fuente del estímulo:** Usuario malintencionado o credencial comprometida.
