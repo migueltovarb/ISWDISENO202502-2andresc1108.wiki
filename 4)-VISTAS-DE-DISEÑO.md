@@ -6,3 +6,4 @@
 <img width="840" height="691" alt="image" src="https://github.com/user-attachments/assets/158bcb58-56b6-4320-b33c-f1d4373bc367" />
 
 # 4.3 Diagrama de Componentes
+<img width="1564" height="821" alt="image" src="https://github.com/user-attachments/assets/30b7e93f-9e4e-4ecb-9022-5ccf9e1a05ce" />
