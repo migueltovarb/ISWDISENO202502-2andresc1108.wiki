@@ -8,3 +8,9 @@
 # 4.3 Diagrama de Componentes
 <img width="1013" height="533" alt="image" src="https://github.com/user-attachments/assets/d6980e83-71d0-4bd3-9ee9-411e83c0fcbf" />
 
+# 4.4 Diagrama de Desarrollo
+
+# 4.5 Diagrama de Despliegue
+<img width="1852" height="804" alt="image" src="https://github.com/user-attachments/assets/c9c6306a-0eeb-40ab-b0ae-daa1f4fc98e2" />
+
+
