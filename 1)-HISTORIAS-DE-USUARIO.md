@@ -3,7 +3,7 @@
 | Código | Historia de usuario. |
 | :---: | :--- |
 | [**HU001**](https://github.com/migueltovarb/ISWDISENO202502-2andresc1108/issues/1) | Iniciar sesión |
-| [**HU002**]https://github.com/migueltovarb/ISWDISENO202502-2andresc1108/issues/2 | Registrar Residente |
+| [**HU002**](https://github.com/migueltovarb/ISWDISENO202502-2andresc1108/issues/2) | Registrar Residente |
 | **HU003** | Asignar Credencial |
 | **HU004** | Revocar-Desactivar Credencial |
 | **HU005** | Validación de Credencial |
